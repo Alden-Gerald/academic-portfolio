@@ -20,7 +20,7 @@ Information Systems student at BINUS University (Kemanggisan), and someone who j
 
 The source of my portfolio site. Every project I show there lives in its own public repo, so the code and history stay where they belong. This repo only holds the page that ties them together.
 
-I redesigned it to feel like an Apple product page: big type, full-width tiles, and things that move as you scroll. Not because it's the easiest way to list four school projects, but because I wanted to see if I could pull it off with nothing but the platform.
+I redesigned it to feel like an Apple product page: big type, full-width tiles, and things that move as you scroll. Not because it's the easiest way to list a handful of projects, but because I wanted to see if I could pull it off with nothing but the platform.
 
 ## What's on the page
 
@@ -38,12 +38,13 @@ I redesigned it to feel like an Apple product page: big type, full-width tiles, 
 | Project | Why it exists |
 | --- | --- |
 | [Lumina](https://github.com/Alden-Gerald/Lumina) | A local-first AI workspace (chat, study, files, coding) running on Ollama. I made it because I wanted to stop depending on cloud AI for everyday stuff. |
+| [Cartly](https://github.com/Alden-Gerald/cartly-ecommerce-react) | An online store in React + TypeScript: guest browsing, sign-in and saved address checked at checkout, prices in rupiah. No hosted demo, so you run it locally (`npm ci && npm run dev`, or Docker). Built and tested in CI on Windows, macOS and Linux. |
 
 ## How the page is built
 
 - **No framework, no build step.** One `index.html`, one `style.css`, one `script.js`. Open the file and it works.
 - **Scroll animation is CSS first.** Reveals, parallax and the progress bar use native scroll-driven animations (`animation-timeline: view()` and `scroll()`). Browsers without support get a small IntersectionObserver fallback.
-- **Each project tile has the real app playing behind it.** The clips were recorded from the actual running apps, then compressed with ffmpeg (about 1.4 MB for all five). They only play while on screen and can be paused.
+- **Each project tile has the real app playing behind it.** The clips were recorded from the actual running apps, then compressed (about 1.6 MB for all six). They only play while on screen and can be paused.
 - **Image carousels** use scroll-snap, with a pill indicator and autoplay that stops as soon as you touch it.
 - **The skills section** shows code scrolling in a fake editor window. The snippets are examples I wrote, not copied from my repos.
 - **Accessibility:** with `prefers-reduced-motion` on, the animations and autoplay turn off and the videos sit on a still frame.

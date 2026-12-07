@@ -4,14 +4,14 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>Alden Gerald Kusnadi | Academic Portfolio</title>
-  <meta name="description" content="Alden Gerald Kusnadi, Information Systems student at BINUS University. Portfolio of a local-first AI workspace plus cloud, system design, and database projects.">
+  <meta name="description" content="Alden Gerald Kusnadi, Information Systems student at BINUS University. Portfolio of a local-first AI workspace, a React online store, and cloud, system design, and database projects.">
   <meta name="author" content="Alden Gerald Kusnadi">
   <meta name="theme-color" content="#1f232b">
   <meta name="color-scheme" content="dark">
 
   <meta property="og:type" content="website">
   <meta property="og:title" content="Alden Gerald Kusnadi | Academic Portfolio">
-  <meta property="og:description" content="A local-first AI workspace plus cloud, system design, and database projects, from an Information Systems student at BINUS University.">
+  <meta property="og:description" content="A local-first AI workspace, a React online store, and cloud, system design, and database projects, from an Information Systems student at BINUS University.">
   <meta property="og:url" content="https://alden-gerald.github.io/academic-portfolio/">
   <meta property="og:image" content="https://alden-gerald.github.io/academic-portfolio/og.png">
   <meta property="og:image:width" content="1200">
@@ -66,7 +66,7 @@
 
         <div class="hero__copy">
           <p class="lead">I’m currently studying at BINUS University, Kemanggisan campus, majoring in Information Systems.</p>
-          <p class="lead lead--second">Building these projects taught me to ask what a system needs before choosing how to build it: weighing trade-offs in cloud storage, separating a design into layers, validating input at the edges, and keeping risky changes behind checks. Below are four university projects and <span translate="no">Lumina</span>, a local-first AI workspace I built on my own. Every repository is public.</p>
+          <p class="lead lead--second">Building these projects taught me to ask what a system needs before choosing how to build it: weighing trade-offs in cloud storage, separating a design into layers, validating input at the edges, and keeping risky changes behind checks. Below are four university projects and two of my own: <span translate="no">Lumina</span>, a local-first AI workspace, and <span translate="no">Cartly</span>, an online store built with React. Every repository is public.</p>
         </div>
 
         <div class="hero__side">
@@ -80,7 +80,7 @@
             <li>
               <a class="split__item split__item--personal" href="#personal">
                 <span class="split__title">Personal Projects</span>
-                <span class="split__text">A local AI workspace I designed, built, and tested myself, outside of coursework.</span>
+                <span class="split__text">A local AI workspace and a React online store, designed, built, and tested myself outside of coursework.</span>
               </a>
             </li>
           </ul>
@@ -251,7 +251,7 @@
       <div class="shell">
         <div class="section__head">
           <h2 id="personal-title">Personal Projects</h2>
-          <p class="section__copy">Started on my own to replace cloud AI services I use every day with something that runs on my machine.</p>
+          <p class="section__copy">Built on my own, outside of coursework. Both run on your own computer: clone the repository and follow the README to try them.</p>
         </div>
       </div>
       <div class="tiles">
@@ -290,6 +290,54 @@
           <dl class="facts"><div><dt>Role</dt><dd>Sole author, from design to testing.</dd></div><div><dt>Decision</dt><dd>Coding tasks run in disposable Git workspaces. Changes are validated first, then applied through a guarded step that verifies and backs up the source files.</dd></div><div><dt>Result</dt><dd>Works with PDF, Office, CSV, and image attachments, and ships with a Python unit test suite.</dd></div></dl>
           <ul class="stack" aria-label="Technologies"><li>Python</li><li>Ollama</li><li>Git workspaces</li><li>MCP</li><li>Web interface</li><li>unittest</li></ul>
         </article>
+        <article class="tile">
+          <div class="tile__bg" aria-hidden="true"><video src="demos/cartly.mp4" poster="demos/cartly-poster.jpg" muted loop playsinline preload="none" tabindex="-1"></video></div>
+          <button class="tile__bgtoggle" type="button" aria-label="Pause background demo">❚❚</button>
+          <div class="tile__text">
+            <p class="tile__eyebrow">Web Development &amp; React</p>
+            <h3><span translate="no">Cartly</span></h3>
+            <p class="tile__lead">An online store built with React and TypeScript. You can browse, search, and add to cart as a guest, the way big marketplaces work. Sign-in and a saved delivery address are only asked for at checkout. Prices are in rupiah.</p>
+            <p class="tile__note"><strong>Run it locally to try it.</strong> There is no hosted demo. Clone the repo, then <code>npm ci</code> and <code>npm run dev</code>, or start it with Docker. Works on Windows, macOS, and Linux.</p>
+            <div class="tile__actions">
+              <a class="btn btn--primary" href="https://github.com/Alden-Gerald/cartly-ecommerce-react#run-it-locally" aria-label="How to run Cartly locally">How to run it</a>
+              <a class="btn" href="https://github.com/Alden-Gerald/cartly-ecommerce-react" aria-label="View repository: Cartly">View repository</a>
+            </div>
+          </div>
+          <div class="gallery" role="group" aria-roledescription="carousel" aria-label="Images of Cartly">
+            <ul class="gallery__track" tabindex="0" aria-label="Scroll sideways to see more">
+              <li class="slide"><figure>
+                <div class="slide__frame"><img src="shots/cartly-home.webp" alt="Cartly’s home page with a hero banner, shopping categories, and discounted products" loading="lazy" decoding="async" draggable="false"></div>
+                <figcaption>The site opens straight on the home page. No sign-in needed to browse.</figcaption>
+              </figure></li>
+              <li class="slide"><figure>
+                <div class="slide__frame"><img src="shots/cartly-catalog.webp" alt="Cartly’s catalog filtered to smartphones, with search, category filters, and sorting" loading="lazy" decoding="async" draggable="false"></div>
+                <figcaption>Catalog with search, category filter, and sorting, all kept in the URL.</figcaption>
+              </figure></li>
+              <li class="slide"><figure>
+                <div class="slide__frame"><img src="shots/cartly-detail.webp" alt="A Cartly product page with an image gallery, rupiah price, stock, and an Add to cart button" loading="lazy" decoding="async" draggable="false"></div>
+                <figcaption>Product page with gallery, rupiah prices, stock, and reviews.</figcaption>
+              </figure></li>
+              <li class="slide"><figure>
+                <div class="slide__frame"><img src="shots/cartly-address-required.webp" alt="Cartly’s checkout asking for a delivery address before an order can be placed" loading="lazy" decoding="async" draggable="false"></div>
+                <figcaption>Checkout checks sign-in first, then asks for a delivery address.</figcaption>
+              </figure></li>
+              <li class="slide"><figure>
+                <div class="slide__frame"><img src="shots/cartly-checkout.webp" alt="Cartly’s checkout with a saved address, payment options, and an order summary" loading="lazy" decoding="async" draggable="false"></div>
+                <figcaption>Saved address, payment choice, and the order summary.</figcaption>
+              </figure></li>
+              <li class="slide"><figure>
+                <div class="slide__frame"><img src="shots/cartly-profile.webp" alt="Cartly’s profile page with account details, an address book, and order history" loading="lazy" decoding="async" draggable="false"></div>
+                <figcaption>Profile with address book and order history. Demo data only.</figcaption>
+              </figure></li>
+            </ul>
+            <div class="gallery__controls">
+              <div class="gallery__dots" role="group" aria-label="Choose image"></div>
+              <button class="gallery__pause" type="button" aria-label="Pause slideshow">❚❚</button>
+            </div>
+          </div>
+          <dl class="facts"><div><dt>Role</dt><dd>Sole author. Product flow, UI, state, and setup.</dd></div><div><dt>Decision</dt><dd>Pinned the Node version and lockfile, read the API address from an env variable, and added a Dockerfile, so any computer gets the same build.</dd></div><div><dt>Result</dt><dd>Every push is built and linted on Windows, macOS, and Linux across Node 20, 22, and 24, and the Docker image is tested too.</dd></div></dl>
+          <ul class="stack" aria-label="Technologies"><li>React 19</li><li>TypeScript</li><li>Vite</li><li>Tailwind CSS</li><li>TanStack Query</li><li>Zustand</li><li>React Hook Form + Zod</li><li>Docker</li><li>GitHub Actions</li></ul>
+        </article>
       </div>
     </section>
 
@@ -297,20 +345,20 @@
       <div class="shell">
         <div class="section__head">
           <h2 id="skills-title">Concepts &amp; Programming Languages</h2>
-          <p class="section__copy">Each group maps to projects above: languages and data to the database apps, cloud and architecture to the AWS and <span translate="no">Hampiness</span> work, local AI to <span translate="no">Lumina</span>.</p>
+          <p class="section__copy">Each group maps to projects above: languages and data to the database apps, cloud and architecture to the AWS and <span translate="no">Hampiness</span> work, local AI to <span translate="no">Lumina</span>, and the React stack to <span translate="no">Cartly</span>.</p>
         </div>
       </div>
       <div class="gallery" role="group" aria-roledescription="carousel" aria-label="Skill groups">
             <ul class="gallery__track" tabindex="0" aria-label="Scroll sideways to see more">
               <li class="slide"><figure>
                 <div class="slide__frame skill-card" role="group" aria-labelledby="skills-code">
-                  <div class="skill-card__text"><h3 id="skills-code">Languages</h3><ul class="chips"><li>Python</li><li>Java &amp; JavaFX</li><li>PHP</li><li>HTML / CSS / JavaScript</li></ul></div>
+                  <div class="skill-card__text"><h3 id="skills-code">Languages</h3><ul class="chips"><li>Python</li><li>Java &amp; JavaFX</li><li>PHP</li><li>HTML / CSS / JavaScript</li><li>TypeScript &amp; React</li></ul></div>
                   <div class="ide" aria-hidden="true">
                     <div class="ide__bar"><span class="ide__dots"><b></b><b></b><b></b></span><span class="ide__tab is-active">main.py</span><span class="ide__tab">App.java</span><span class="ide__tab">index.php</span><span class="ide__tab">script.js</span></div>
                     <div class="ide__view"><div class="ide__scroll" style="--dur:32s"><div class="ide__code"><div class="l"><i class="c"># main.py</i></div><div class="l"><i class="k">def</i> <i class="f">average</i>(scores):</div><div class="l">    <i class="k">if</i> <i class="k">not</i> scores:</div><div class="l">        <i class="k">return</i> <i class="n">0</i></div><div class="l">    <i class="k">return</i> <i class="f">sum</i>(scores) / <i class="f">len</i>(scores)</div><div class="l">&nbsp;</div><div class="l">grades = {<i class="s">"Ayu"</i>: [<i class="n">88</i>, <i class="n">92</i>], <i class="s">"Budi"</i>: [<i class="n">75</i>, <i class="n">81</i>]}</div><div class="l"><i class="k">for</i> name, scores <i class="k">in</i> grades.<i class="f">items</i>():</div><div class="l">    <i class="f">print</i>(f<i class="s">"{name}: {average(scores):.1f}"</i>)</div><div class="l">&nbsp;</div><div class="l"><i class="c">// App.java</i></div><div class="l"><i class="k">public</i> <i class="k">class</i> App <i class="k">extends</i> Application {</div><div class="l">    @Override</div><div class="l">    <i class="k">public</i> <i class="k">void</i> <i class="f">start</i>(Stage stage) {</div><div class="l">        TableView&lt;Student&gt; table = <i class="k">new</i> TableView&lt;&gt;();</div><div class="l">        table.<i class="f">setItems</i>(dao.<i class="f">findAll</i>());</div><div class="l">        stage.<i class="f">setScene</i>(<i class="k">new</i> <i class="f">Scene</i>(table, <i class="n">640</i>, <i class="n">400</i>));</div><div class="l">        stage.<i class="f">show</i>();</div><div class="l">    }</div><div class="l">}</div><div class="l">&nbsp;</div><div class="l"><i class="c">// index.php</i></div><div class="l">$stmt = $pdo-&gt;<i class="f">prepare</i>(<i class="s">'SELECT * FROM products WHERE id = ?'</i>);</div><div class="l">$stmt-&gt;<i class="f">execute</i>([$_GET[<i class="s">'id'</i>]]);</div><div class="l">$product = $stmt-&gt;<i class="f">fetch</i>();</div><div class="l"><i class="k">echo</i> <i class="f">htmlspecialchars</i>($product[<i class="s">'name'</i>]);</div><div class="l">&nbsp;</div><div class="l"><i class="c">// script.js</i></div><div class="l"><i class="k">const</i> cards = document.<i class="f">querySelectorAll</i>(<i class="s">".card"</i>);</div><div class="l">cards.<i class="f">forEach</i>((card) =&gt; {</div><div class="l">  card.<i class="f">addEventListener</i>(<i class="s">"click"</i>, () =&gt; {</div><div class="l">    card.classList.<i class="f">toggle</i>(<i class="s">"is-open"</i>);</div><div class="l">  });</div><div class="l">});</div><div class="l">&nbsp;</div><div class="l">&nbsp;</div><div class="l">&nbsp;</div><div class="l">&nbsp;</div></div><div class="ide__code"><div class="l"><i class="c"># main.py</i></div><div class="l"><i class="k">def</i> <i class="f">average</i>(scores):</div><div class="l">    <i class="k">if</i> <i class="k">not</i> scores:</div><div class="l">        <i class="k">return</i> <i class="n">0</i></div><div class="l">    <i class="k">return</i> <i class="f">sum</i>(scores) / <i class="f">len</i>(scores)</div><div class="l">&nbsp;</div><div class="l">grades = {<i class="s">"Ayu"</i>: [<i class="n">88</i>, <i class="n">92</i>], <i class="s">"Budi"</i>: [<i class="n">75</i>, <i class="n">81</i>]}</div><div class="l"><i class="k">for</i> name, scores <i class="k">in</i> grades.<i class="f">items</i>():</div><div class="l">    <i class="f">print</i>(f<i class="s">"{name}: {average(scores):.1f}"</i>)</div><div class="l">&nbsp;</div><div class="l"><i class="c">// App.java</i></div><div class="l"><i class="k">public</i> <i class="k">class</i> App <i class="k">extends</i> Application {</div><div class="l">    @Override</div><div class="l">    <i class="k">public</i> <i class="k">void</i> <i class="f">start</i>(Stage stage) {</div><div class="l">        TableView&lt;Student&gt; table = <i class="k">new</i> TableView&lt;&gt;();</div><div class="l">        table.<i class="f">setItems</i>(dao.<i class="f">findAll</i>());</div><div class="l">        stage.<i class="f">setScene</i>(<i class="k">new</i> <i class="f">Scene</i>(table, <i class="n">640</i>, <i class="n">400</i>));</div><div class="l">        stage.<i class="f">show</i>();</div><div class="l">    }</div><div class="l">}</div><div class="l">&nbsp;</div><div class="l"><i class="c">// index.php</i></div><div class="l">$stmt = $pdo-&gt;<i class="f">prepare</i>(<i class="s">'SELECT * FROM products WHERE id = ?'</i>);</div><div class="l">$stmt-&gt;<i class="f">execute</i>([$_GET[<i class="s">'id'</i>]]);</div><div class="l">$product = $stmt-&gt;<i class="f">fetch</i>();</div><div class="l"><i class="k">echo</i> <i class="f">htmlspecialchars</i>($product[<i class="s">'name'</i>]);</div><div class="l">&nbsp;</div><div class="l"><i class="c">// script.js</i></div><div class="l"><i class="k">const</i> cards = document.<i class="f">querySelectorAll</i>(<i class="s">".card"</i>);</div><div class="l">cards.<i class="f">forEach</i>((card) =&gt; {</div><div class="l">  card.<i class="f">addEventListener</i>(<i class="s">"click"</i>, () =&gt; {</div><div class="l">    card.classList.<i class="f">toggle</i>(<i class="s">"is-open"</i>);</div><div class="l">  });</div><div class="l">});</div><div class="l">&nbsp;</div><div class="l">&nbsp;</div><div class="l">&nbsp;</div><div class="l">&nbsp;</div></div></div></div>
                   </div>
                 </div>
-                <figcaption>Used in Student Registration, ThriftVibe, Hampiness, and Lumina.</figcaption>
+                <figcaption>Used in Student Registration, ThriftVibe, Hampiness, Lumina, and Cartly.</figcaption>
               </figure></li>
               <li class="slide"><figure>
                 <div class="slide__frame skill-card" role="group" aria-labelledby="skills-data">
@@ -334,7 +382,7 @@
               </figure></li>
               <li class="slide"><figure>
                 <div class="slide__frame skill-card" role="group" aria-labelledby="skills-practice">
-                  <div class="skill-card__text"><h3 id="skills-practice">Engineering Practice</h3><ul class="chips"><li>UML &amp; DFD</li><li>DAO pattern</li><li>Input validation</li><li>Prepared statements</li><li>Role-based workflows</li></ul></div>
+                  <div class="skill-card__text"><h3 id="skills-practice">Engineering Practice</h3><ul class="chips"><li>UML &amp; DFD</li><li>DAO pattern</li><li>Input validation</li><li>Prepared statements</li><li>Role-based workflows</li><li>Reproducible builds &amp; CI</li></ul></div>
                   <div class="ide" aria-hidden="true">
                     <div class="ide__bar"><span class="ide__dots"><b></b><b></b><b></b></span><span class="ide__tab is-active">StudentDao.java</span></div>
                     <div class="ide__view"><div class="ide__scroll" style="--dur:21s"><div class="ide__code"><div class="l"><i class="c">// StudentDao.java</i></div><div class="l"><i class="k">public</i> <i class="k">class</i> StudentDao {</div><div class="l">    <i class="k">private</i> <i class="k">final</i> DataSource source;</div><div class="l">&nbsp;</div><div class="l">    <i class="k">public</i> <i class="k">void</i> <i class="f">save</i>(Student s) <i class="k">throws</i> SQLException {</div><div class="l">        <i class="f">validate</i>(s);</div><div class="l">        String sql = <i class="s">"INSERT INTO students (name, major) VALUES (?, ?)"</i>;</div><div class="l">        <i class="k">try</i> (Connection c = source.<i class="f">getConnection</i>();</div><div class="l">             PreparedStatement ps = c.<i class="f">prepareStatement</i>(sql)) {</div><div class="l">            ps.<i class="f">setString</i>(<i class="n">1</i>, s.<i class="f">getName</i>());</div><div class="l">            ps.<i class="f">setString</i>(<i class="n">2</i>, s.<i class="f">getMajor</i>());</div><div class="l">            ps.<i class="f">executeUpdate</i>();</div><div class="l">        }</div><div class="l">    }</div><div class="l">&nbsp;</div><div class="l">    <i class="k">private</i> <i class="k">void</i> <i class="f">validate</i>(Student s) {</div><div class="l">        <i class="k">if</i> (s.<i class="f">getName</i>().<i class="f">isBlank</i>()) {</div><div class="l">            <i class="k">throw</i> <i class="k">new</i> <i class="f">IllegalArgumentException</i>(<i class="s">"Name required"</i>);</div><div class="l">        }</div><div class="l">    }</div><div class="l">}</div><div class="l">&nbsp;</div><div class="l">&nbsp;</div><div class="l">&nbsp;</div><div class="l">&nbsp;</div></div><div class="ide__code"><div class="l"><i class="c">// StudentDao.java</i></div><div class="l"><i class="k">public</i> <i class="k">class</i> StudentDao {</div><div class="l">    <i class="k">private</i> <i class="k">final</i> DataSource source;</div><div class="l">&nbsp;</div><div class="l">    <i class="k">public</i> <i class="k">void</i> <i class="f">save</i>(Student s) <i class="k">throws</i> SQLException {</div><div class="l">        <i class="f">validate</i>(s);</div><div class="l">        String sql = <i class="s">"INSERT INTO students (name, major) VALUES (?, ?)"</i>;</div><div class="l">        <i class="k">try</i> (Connection c = source.<i class="f">getConnection</i>();</div><div class="l">             PreparedStatement ps = c.<i class="f">prepareStatement</i>(sql)) {</div><div class="l">            ps.<i class="f">setString</i>(<i class="n">1</i>, s.<i class="f">getName</i>());</div><div class="l">            ps.<i class="f">setString</i>(<i class="n">2</i>, s.<i class="f">getMajor</i>());</div><div class="l">            ps.<i class="f">executeUpdate</i>();</div><div class="l">        }</div><div class="l">    }</div><div class="l">&nbsp;</div><div class="l">    <i class="k">private</i> <i class="k">void</i> <i class="f">validate</i>(Student s) {</div><div class="l">        <i class="k">if</i> (s.<i class="f">getName</i>().<i class="f">isBlank</i>()) {</div><div class="l">            <i class="k">throw</i> <i class="k">new</i> <i class="f">IllegalArgumentException</i>(<i class="s">"Name required"</i>);</div><div class="l">        }</div><div class="l">    }</div><div class="l">}</div><div class="l">&nbsp;</div><div class="l">&nbsp;</div><div class="l">&nbsp;</div><div class="l">&nbsp;</div></div></div></div>
